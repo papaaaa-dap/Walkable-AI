@@ -1,0 +1,97 @@
+:root {
+  color-scheme:dark;
+  --mint:#79f4d0;
+  --panel:#09191bea;
+  --muted:#b9cccd;
+  --line:#ffffff29;
+  --bottom:max(18px,env(safe-area-inset-bottom));
+  --top:max(16px,env(safe-area-inset-top));
+  --left:max(16px,env(safe-area-inset-left));
+  --right:max(16px,env(safe-area-inset-right));
+  font:16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:#fff;background:#09191b;font-variant-numeric:tabular-nums;
+}
+* {box-sizing:border-box}
+[hidden],.symbols {display:none!important}
+body,h1,h2,p,dl,dd {margin:0}
+body {overflow:hidden}
+button {font:inherit;color:inherit;font-weight:600;border:0;background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;touch-action:manipulation}
+button:active {opacity:.72}
+button:disabled {opacity:.48;cursor:default}
+button:focus-visible {outline:3px solid var(--mint);outline-offset:2px}
+svg {width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2 {font-size:22px;line-height:1.2;text-wrap:balance}
+p {text-wrap:pretty}
+#cameraView {position:relative;width:100%;height:100dvh;isolation:isolate}
+video,canvas {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+video {object-fit:cover}
+.glass {background:var(--panel);border:1px solid var(--line);border-radius:24px}
+header {position:absolute;display:flex;top:var(--top);left:var(--left);right:var(--right);align-items:center;gap:8px}
+.brand,#gps {display:flex;align-items:center;padding:0 14px;height:44px;gap:6px}
+.brand {font-weight:700;font-size:15px;margin-right:auto}
+.brand svg {color:var(--mint);stroke-width:2.3}
+.icon {width:44px;height:44px;border-radius:50%;padding:0}
+#gps {font-size:13px}
+#gps svg {width:18px}
+#gps[aria-pressed=true] {color:var(--mint);border-color:var(--mint)}
+#prompt {position:absolute;inset:calc(var(--top) + 50px) 8% calc(var(--bottom) + 180px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}
+#prompt>svg {width:42px;height:42px;color:var(--mint);stroke-width:1.5}
+#explain {font-size:14px;max-width:340px;color:var(--muted)}
+.primary {padding:12px 22px;color:#06332a;font-weight:700;background:var(--mint);border-radius:15px}
+#notice {position:absolute;top:calc(var(--top) + 56px);left:50%;transform:translateX(-50%);max-width:85%;width:max-content;text-align:center;padding:10px 16px;font-size:14px}
+#controls {position:absolute;left:var(--left);right:var(--right);bottom:var(--bottom);display:flex;align-items:center;flex-direction:column;gap:14px}
+#stats {display:flex;align-items:center;width:100%;max-width:450px;padding:14px 0;border-radius:20px}
+.state {padding:0 14px;flex:1;min-width:0}
+small {font-size:clamp(10px,2.85vw,12px);color:var(--muted);display:block;font-weight:500}
+.state small {display:flex;align-items:center;gap:6px;margin-bottom:4px}
+i {width:7px;height:7px;background:var(--muted);border-radius:50%}
+#stats[data-condition="Deteksi berhasil"] i {background:var(--mint)}
+#stats[data-condition="Trotoar tidak terdeteksi"] i {background:#ffda78}
+strong {display:block;font-size:clamp(14px,4vw,18px);line-height:1.17}
+.count {border-left:1px solid var(--line);text-align:center;min-width:23%;padding:0 6px}
+.count b {font-size:21px;line-height:1.2;font-weight:650}
+#recBadge {position:absolute;top:calc(var(--top) + 56px);left:var(--left);display:flex;align-items:center;gap:8px;padding:6px 14px;font-size:13px;font-weight:700;color:#fff;border-color:#ff5f52}
+#recBadge i {width:8px;height:8px;background:#ff5f52;border-radius:50%}
+nav {display:flex;align-items:center;justify-content:space-between;width:min(100%,340px);padding:10px 18px;border-radius:50px!important}
+nav button {flex-direction:column;gap:4px;font-size:11px;font-weight:500;width:58px}
+nav svg {width:23px;height:23px}
+#record[data-recording="true"] {color:#ff7e73}
+#record[data-recording="true"] svg {fill:#ff7e73;stroke:#ff7e73}
+#shutter {border:3px solid white;border-radius:50%;width:66px;height:66px;padding:4px;flex:none}
+#shutter:before {content:"";background:white;width:100%;height:100%;border-radius:50%}
+#shutter:active:before {background:var(--mint)}
+dialog {color:white;background:#0c1e20;width:min(100%,550px);height:100dvh;max-height:100dvh;max-width:100%;border:0;padding:0;overflow:hidden}
+dialog[open] {display:flex;flex-direction:column}
+dialog::backdrop {background:#030f11c9}
+.sheetbar,.sheetfoot {padding:var(--top) 20px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}
+.sheetbar .icon {background:#ffffff10}
+.sheetfoot {padding:12px 20px var(--bottom);border-top:1px solid var(--line);flex-direction:column}
+.sheetfoot button {width:100%}
+#scroll {overflow:auto;flex:1;padding:20px;overscroll-behavior:contain}
+#status {text-align:center;margin:15vh auto;max-width:290px;color:var(--muted)}
+#status:empty,#pdfError:empty {display:none}
+#pdfError {color:#ffbc9b}
+#picture {display:block;width:100%;max-height:47dvh;object-fit:contain;border-radius:14px;background:#061315}
+#stamp,#place,.note,#entries span {font-size:13px;color:var(--muted);font-weight:400}
+#stamp {margin:18px 0 6px}
+#verdict,#back {color:var(--mint)}
+#metrics {display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0;padding:16px 0;border-block:1px solid var(--line)}
+dt {font-size:15px;font-weight:650;color:#fff}
+dd {font-size:13px;font-weight:400;color:var(--muted)}
+.note {margin:12px 0}
+#entries button {padding:15px 0;text-align:left;width:100%;border-bottom:1px solid var(--line);justify-content:space-between}
+#entries button:first-child {padding-top:0}
+#entries div {display:grid;gap:5px}
+#entries svg {color:var(--mint)}
+#entries strong {font-size:18px}
+@media (orientation:landscape) and (max-height:600px), (min-aspect-ratio: 4/3) {
+  #controls {display:contents}
+  header {right:calc(var(--right) + 100px)}
+  nav {position:absolute;top:50%;transform:translateY(-50%);right:var(--right);height:min(290px,92dvh);width:86px;flex-direction:column;padding:16px 8px}
+  #stats {position:absolute;left:var(--left);bottom:var(--bottom);max-width:min(390px,66vw);padding:11px 0}
+  #prompt {inset:calc(var(--top) + 50px) calc(var(--right) + 105px) calc(var(--bottom) + 80px) var(--left);gap:6px}
+  #prompt>svg {display:none}
+  #notice {top:calc(var(--top) + 48px);max-width:65%}
+  .sheetbar {padding-top:8px}
+}
+@media (max-height:420px) {#prompt h1 {font-size:17px} #explain {font-size:12px}}

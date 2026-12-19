@@ -1,0 +1,85 @@
+{
+  "versi": 1,
+  "id": "f47be892005028c5",
+  "path": "dataset/raw/foto/IMG_1105.HEIC",
+  "frame": null,
+  "detik": null,
+  "ukuran": [
+    4284,
+    5712
+  ],
+  "koordinat": "piksel_asli_berorientasi",
+  "mode": "Foto",
+  "poligon": [
+    [
+      54,
+      5705
+    ],
+    [
+      565,
+      3642
+    ],
+    [
+      1325,
+      3017
+    ],
+    [
+      1654,
+      2412
+    ],
+    [
+      1849,
+      2285
+    ],
+    [
+      2044,
+      2285
+    ],
+    [
+      2690,
+      2916
+    ],
+    [
+      4277,
+      3777
+    ],
+    [
+      4277,
+      5705
+    ]
+  ],
+  "tinjau_area": false,
+  "objek": [
+    {
+      "kotak": [
+        800,
+        3844,
+        3470,
+        4764
+      ],
+      "kategori": "Benda penghalang",
+      "sublabel": "Material proyek",
+      "catatan": "Papan dan lembaran melintang pada permukaan.",
+      "relasi": "Mengambil ruang jalur",
+      "sumber": "Pengguna"
+    },
+    {
+      "kotak": [
+        1480,
+        4865,
+        3275,
+        5537
+      ],
+      "kategori": "Kerusakan permukaan",
+      "sublabel": "Ubin pecah",
+      "catatan": "Pecahan dan permukaan terkelupas di depan material.",
+      "relasi": "Mengambil ruang jalur",
+      "sumber": "Pengguna"
+    }
+  ],
+  "koreksi": {},
+  "selesai_benda": true,
+  "selesai_permukaan": true,
+  "status": "Jalur menyempit",
+  "alasan": "Material melintang di bagian tengah. Sisa ruang tampak di sisi tumpukan."
+}

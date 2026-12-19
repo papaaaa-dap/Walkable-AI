@@ -1,0 +1,21 @@
+{
+  "versi": 1,
+  "id": "d6b0325867ce3326",
+  "path": "dataset/raw/video/VID_20261201_134428.mp4",
+  "frame": 120,
+  "detik": 4.0061,
+  "ukuran": [
+    1080,
+    1920
+  ],
+  "koordinat": "piksel_asli_berorientasi",
+  "mode": "Kamera bergerak",
+  "poligon": [],
+  "tinjau_area": true,
+  "objek": [],
+  "koreksi": {},
+  "selesai_benda": false,
+  "selesai_permukaan": false,
+  "status": "Belum dapat dinilai",
+  "alasan": "Papan dan tiang memenuhi frame. Ruang berjalan tidak terlihat cukup jelas."
+}

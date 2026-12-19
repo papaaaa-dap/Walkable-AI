@@ -1,0 +1,68 @@
+{
+  "versi": 1,
+  "id": "48c5ef3c8add1ef4",
+  "path": "dataset/raw/foto/IMG_1131.HEIC",
+  "frame": null,
+  "detik": null,
+  "ukuran": [
+    3024,
+    4032
+  ],
+  "koordinat": "piksel_asli_berorientasi",
+  "mode": "Foto",
+  "poligon": [
+    [
+      0,
+      2609
+    ],
+    [
+      997,
+      2106
+    ],
+    [
+      1367,
+      1916
+    ],
+    [
+      1643,
+      1907
+    ],
+    [
+      1756,
+      2016
+    ],
+    [
+      3019,
+      2856
+    ],
+    [
+      3019,
+      4027
+    ],
+    [
+      0,
+      4027
+    ]
+  ],
+  "tinjau_area": false,
+  "objek": [
+    {
+      "kotak": [
+        1130,
+        1651,
+        1400,
+        2116
+      ],
+      "kategori": "Benda penghalang",
+      "sublabel": "Papan reklame",
+      "catatan": "Papan soto berkaki menempati tepi kiri jalur.",
+      "relasi": "Mengambil ruang jalur",
+      "sumber": "Pengguna"
+    }
+  ],
+  "koreksi": {},
+  "selesai_benda": true,
+  "selesai_permukaan": true,
+  "status": "Jalur menyempit",
+  "alasan": "Papan di kiri dan deretan motor di kanan menyisakan lintasan di tengah."
+}

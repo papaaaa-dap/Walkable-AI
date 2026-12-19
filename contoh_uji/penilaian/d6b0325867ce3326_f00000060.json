@@ -1,0 +1,21 @@
+{
+  "versi": 1,
+  "id": "d6b0325867ce3326",
+  "path": "dataset/raw/video/VID_20261201_134428.mp4",
+  "frame": 60,
+  "detik": 2.003,
+  "ukuran": [
+    1080,
+    1920
+  ],
+  "koordinat": "piksel_asli_berorientasi",
+  "mode": "Kamera bergerak",
+  "poligon": [],
+  "tinjau_area": true,
+  "objek": [],
+  "koreksi": {},
+  "selesai_benda": false,
+  "selesai_permukaan": false,
+  "status": "Belum dapat dinilai",
+  "alasan": "Kamera berputar. Orang dan fasad menutupi batas jalur."
+}

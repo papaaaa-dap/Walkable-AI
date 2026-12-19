@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09191b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Walkable AI Mobile</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/app.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="route" viewBox="0 0 24 24"><path d="M5 20 10 4m9 16L14 4m-2 13v-3m0-5V7"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+  <symbol id="photos" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="1.6"/><path d="m4 18 5-5 3 3 4-5 5 5"/></symbol>
+  <symbol id="time" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l3 2"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M4 6h4l2-3h4l2 3h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2.5"/><path d="m16 10 6-3v10l-6-3Z"/></symbol>
+  <symbol id="stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+</svg>
+<main id="cameraView">
+  <video id="feed" muted autoplay playsinline></video>
+  <canvas id="overlay" aria-hidden="true"></canvas>
+  <header>
+    <div class="brand glass"><svg><use href="#route"/></svg>Walkable AI</div>
+    <button id="gps" class="glass" aria-pressed="false" aria-label="Sertakan lokasi GPS saat pemeriksaan"><svg><use href="#pin"/></svg><span>GPS</span></button>
+    <button id="fullscreen" class="glass icon" aria-label="Layar penuh"><svg><use href="#expand"/></svg></button>
+  </header>
+  <section id="prompt">
+    <svg><use href="#camera"/></svg>
+    <h1 id="headline">Membuka kamera</h1>
+    <p id="explain">Izinkan akses kamera untuk melihat kondisi trotoar.</p>
+    <button class="primary" id="retry" hidden>Coba lagi</button>
+  </section>
+  <div id="recBadge" class="glass" role="status" hidden><i></i><span id="recTime">00:00</span></div>
+  <div id="notice" class="glass" role="status" hidden></div>
+  <div id="controls">
+    <section class="glass" id="stats" aria-label="Status deteksi trotoar">
+      <div class="state"><small><i></i> <span id="liveLabel">Status deteksi</span></small><strong id="condition">Menunggu kamera</strong></div>
+      <div class="count"><b id="obstacles">–</b><small>Hambatan</small></div>
+      <div class="count"><b id="damage">–</b><small>Kerusakan/Air</small></div>
+    </section>
+    <nav class="glass" aria-label="Kontrol kamera">
+      <button id="gallery"><svg><use href="#photos"/></svg>Galeri</button>
+      <button id="shutter" aria-label="Ambil foto dan simpan pemeriksaan" disabled></button>
+      <button id="record" aria-label="Rekam video trotoar"><svg><use href="#video"/></svg><span>Rekam</span></button>
+      <button id="history"><svg><use href="#time"/></svg>Riwayat</button>
+    </nav>
+  </div>
+  <input type="file" id="picker" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,video/mp4,video/webm,video/quicktime,.heic,.heif,.mp4,.mov,.webm" hidden>
+  <input type="file" id="take" accept="image/*" capture="environment" hidden>
+  <input type="file" id="takeVideo" accept="video/*" capture="environment" hidden>
+</main>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheetbar"><h2 id="sheetTitle">Riwayat</h2><button id="close" class="icon" aria-label="Kembali ke kamera"><svg><use href="#cross"/></svg></button></div>
+  <div id="scroll">
+    <p id="status" role="status"></p>
+    <section id="entries" hidden></section>
+    <article id="detail" hidden>
+      <img id="picture" alt="Foto pemeriksaan dengan penanda trotoar dan objek">
+      <p id="stamp"></p>
+      <h2 id="verdict"></h2>
+      <dl id="metrics"></dl>
+      <p id="place"></p>
+      <p class="note">Toska menandai area trotoar. Hasil menunjukkan objek dan kondisi yang berpotensi menghambat pejalan kaki.</p>
+      <button id="back" hidden>Kembali ke riwayat</button>
+    </article>
+  </div>
+  <div class="sheetfoot" hidden><span id="pdfError" role="status"></span><button class="primary" id="export"><svg><use href="#down"/></svg><span>Ekspor PDF</span></button></div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "versi": 1,
+  "id": "48c5ef3c8add1ef4",
+  "path": "dataset/raw/foto/IMG_1131.HEIC",
+  "frame": null,
+  "detik": null,
+  "ukuran": [
+    3024,
+    4032
+  ],
+  "koordinat": "piksel_asli_berorientasi",
+  "model": "YOLOv4-tiny COCO",
+  "ambang_skor": 0.25,
+  "nms": 0.45,
+  "objek": [
+    {
+      "kategori": "Orang",
+      "kotak": [
+        1454,
+        1774,
+        1580,
+        2161
+      ],
+      "skor": 0.86133,
+      "sumber": "Model"
+    },
+    {
+      "kategori": "Motor",
+      "kotak": [
+        2074,
+        1861,
+        2908,
+        2879
+      ],
+      "skor": 0.46537,
+      "sumber": "Model"
+    },
+    {
+      "kategori": "Motor",
+      "kotak": [
+        1793,
+        1900,
+        2006,
+        2258
+      ],
+      "skor": 0.43421,
+      "sumber": "Model"
+    },
+    {
+      "kategori": "Motor",
+      "kotak": [
+        1919,
+        1851,
+        2229,
+        2336
+      ],
+      "skor": 0.42002,
+      "sumber": "Model"
+    }
+  ]
+}
