@@ -17,18 +17,6 @@ Menampilkan daftar objek di area trotoar beserta keterangan potensi hambatan bag
 
 ![Panel detail desktop](desktop-detail.jpg)
 
-### Deteksi Foto Tanpa Hambatan (`IMG_1105.HEIC`)
-- Status: **Deteksi berhasil**
-- Ringkasan: **Tidak ada hambatan terdeteksi**
-
-![Hasil deteksi desktop foto 2](desktop-foto-2.jpg)
-
-### Deteksi Frame Video (`VID_20261201_134428.mp4`, frame 0)
-- Status: **Deteksi berhasil**
-- Ringkasan: **Tidak ada hambatan terdeteksi**
-
-![Hasil deteksi desktop video](desktop-video.jpg)
-
 ## 2. Pengujian Mobile
 
 ### Foto Mobile (`IMG_1131.HEIC`)
@@ -37,11 +25,5 @@ Menampilkan daftar objek di area trotoar beserta keterangan potensi hambatan bag
 
 ![Hasil deteksi mobile foto](mobile-foto.jpg)
 
-### Upload / Rekam Video Mobile (`VID_20261201_134428.mp4`, 6 sampel frame)
-- Status: **Deteksi berhasil**
-- Ringkasan: **Ditemukan: Motor**
-
-![Hasil deteksi mobile video](mobile-video.jpg)
-
 ### Laporan PDF Mobile
-Contoh ekspor PDF gabungan (foto & video) tersedia di [mobile-laporan.pdf](mobile-laporan.pdf).
+Contoh ekspor PDF tersedia di [mobile-laporan.pdf](mobile-laporan.pdf).
