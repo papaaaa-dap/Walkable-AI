@@ -2,7 +2,9 @@
 
 Aplikasi deteksi objek dan kondisi penghambat pejalan kaki di trotoar Surabaya (proyek UAS Forensik Digital Kelompok 2, Universitas Airlangga). Berjalan lokal di CPU menggunakan Python, OpenCV, ONNX Runtime, dan Tkinter.
 
-![Tampilan deteksi desktop terbaru](contoh_uji/desktop-detail.jpg)
+| Mobile | Desktop (Detail) |
+| :---: | :---: |
+| <img src="contoh_uji/mobile-foto.jpg" alt="Tampilan mobile" width="240"> | <img src="contoh_uji/desktop-detail.jpg" alt="Tampilan detail desktop" width="600"> |
 
 Lihat contoh hasil uji desktop dan mobile (termasuk panel detail dan laporan PDF) di [contoh_uji/README.md](contoh_uji/README.md).
 
