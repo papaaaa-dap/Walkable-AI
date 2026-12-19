@@ -181,20 +181,20 @@ def assess(image, labels, objects):
             continue
         x1,y1,x2,y2 = item["kotak"]
         bw = x2-x1+1
-        trim = int(.20*bw)
+        trim = int(.15*bw)
         left, right = max(0, x1+trim), min(w, x2-trim+1)
-        margin = max(2, round(h*.01))
-        band = sidewalk[max(0,y2-margin):min(h,y2+2),left:right]
+        margin = max(3, round(h*.015))
+        band = sidewalk[max(0,y2-margin):min(h,y2+margin+1),left:right]
         if not band.size:
             continue
         overlap = float(band.mean())
         clipped_side = x1 <= 2 or x2 >= w - 3
-        threshold = .85 if (clipped_side and item["kategori"] in {"Mobil","Bus","Truk","Motor"}) else .60
+        threshold = .75 if (clipped_side and item["kategori"] in {"Mobil","Bus","Truk","Motor"}) else .32
         if overlap < threshold:
             continue
         # Pastikan tidak ada dominasi piksel jalan (ADE20K=6) di bawah alas objek.
-        road_band = (labels[max(0,y2-margin):min(h,y2+2),left:right] == 6)
-        if road_band.size and float(road_band.mean()) > .25:
+        road_band = (labels[max(0,y2-margin):min(h,y2+margin+1),left:right] == 6)
+        if road_band.size and float(road_band.mean()) > .20:
             continue
         if item["kategori"] == "Orang":
             item["keterangan"] = "Pejalan kaki (bukan hambatan)"
