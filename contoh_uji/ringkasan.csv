@@ -1,8 +1,0 @@
-﻿id,path,frame,detik,mode,status,alasan,tinjau_area,selesai_benda,selesai_permukaan,orang,motor,penghalang,rincian,kerusakan,permukaan,perlu_ditinjau
-48c5ef3c8add1ef4,dataset/raw/foto/IMG_1131.HEIC,,,Foto,Jalur menyempit,Papan di kiri dan deretan motor di kanan menyisakan lintasan di tengah.,False,True,True,1,3,1,papan reklame,0,Tidak tampak kerusakan,0
-cac17fc221af0472,dataset/raw/foto/IMG_20261201_131902_707.jpg,,,Foto,Jalur bebas,Ruang berjalan tampak terbuka. Kerusakan ubin dicatat terpisah.,False,True,True,2,0,0,,4,Terdapat kerusakan,0
-d6b0325867ce3326,dataset/raw/video/VID_20261201_134428.mp4,0,0.0,Kamera bergerak,Jalur menyempit,Tiang dan pohon mengambil sebagian jalur yang terlihat.,False,False,False,0,0,1,tiang,Belum diperiksa,Belum diperiksa,0
-d6b0325867ce3326,dataset/raw/video/VID_20261201_134428.mp4,60,2.003,Kamera bergerak,Belum dapat dinilai,Kamera berputar. Orang dan fasad menutupi batas jalur.,True,False,False,1,Belum dapat dinilai,Belum diperiksa,,Belum diperiksa,Belum diperiksa,0
-d6b0325867ce3326,dataset/raw/video/VID_20261201_134428.mp4,120,4.0061,Kamera bergerak,Belum dapat dinilai,Papan dan tiang memenuhi frame. Ruang berjalan tidak terlihat cukup jelas.,True,False,False,0,Belum dapat dinilai,Belum diperiksa,,Belum diperiksa,Belum diperiksa,0
-d6b0325867ce3326,dataset/raw/video/VID_20261201_134428.mp4,180,6.0091,Kamera bergerak,Jalur menyempit,Deretan motor mengambil sisi kanan jalur. Bagian tengah masih terlihat terbuka.,False,False,False,0,4,Belum diperiksa,,Belum diperiksa,Belum diperiksa,0
-f47be892005028c5,dataset/raw/foto/IMG_1105.HEIC,,,Foto,Jalur menyempit,Material melintang di bagian tengah. Sisa ruang tampak di sisi tumpukan.,False,True,True,0,0,1,material proyek,1,Terdapat kerusakan,0

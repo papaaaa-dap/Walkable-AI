@@ -1,0 +1,96 @@
+{
+  "desktop": [
+    {
+      "file": "desktop-foto.jpg",
+      "sumber": "dataset/raw/foto/IMG_1131.HEIC",
+      "frame": null,
+      "detail": false,
+      "status": "Deteksi berhasil",
+      "ringkasan": "Ditemukan: Motor",
+      "objek": [
+        {
+          "kategori": "Orang",
+          "berpotensi_hambatan": false,
+          "keterangan": "Pejalan kaki (bukan hambatan)"
+        },
+        {
+          "kategori": "Motor",
+          "berpotensi_hambatan": true,
+          "keterangan": "Berpotensi menghambat pejalan kaki"
+        }
+      ]
+    },
+    {
+      "file": "desktop-detail.jpg",
+      "sumber": "dataset/raw/foto/IMG_1131.HEIC",
+      "frame": null,
+      "detail": true,
+      "status": "Deteksi berhasil",
+      "ringkasan": "Ditemukan: Motor",
+      "objek": [
+        {
+          "kategori": "Orang",
+          "berpotensi_hambatan": false,
+          "keterangan": "Pejalan kaki (bukan hambatan)"
+        },
+        {
+          "kategori": "Motor",
+          "berpotensi_hambatan": true,
+          "keterangan": "Berpotensi menghambat pejalan kaki"
+        }
+      ]
+    },
+    {
+      "file": "desktop-foto-2.jpg",
+      "sumber": "dataset/raw/foto/IMG_1105.HEIC",
+      "frame": null,
+      "detail": false,
+      "status": "Deteksi berhasil",
+      "ringkasan": "Tidak ada hambatan terdeteksi",
+      "objek": []
+    },
+    {
+      "file": "desktop-video.jpg",
+      "sumber": "dataset/raw/video/VID_20261201_134428.mp4",
+      "frame": 0,
+      "detail": false,
+      "status": "Deteksi berhasil",
+      "ringkasan": "Tidak ada hambatan terdeteksi",
+      "objek": []
+    }
+  ],
+  "mobile": [
+    {
+      "file": "mobile-foto.jpg",
+      "sumber": "dataset/raw/foto/IMG_1131.HEIC",
+      "status": "Deteksi berhasil",
+      "ringkasan": "Ditemukan: Motor",
+      "items": [
+        {
+          "name": "Orang",
+          "hazard": false,
+          "note": "Pejalan kaki (bukan hambatan)"
+        },
+        {
+          "name": "Motor",
+          "hazard": true,
+          "note": "Berpotensi menghambat pejalan kaki"
+        }
+      ]
+    },
+    {
+      "file": "mobile-video.jpg",
+      "sumber": "dataset/raw/video/VID_20261201_134428.mp4",
+      "status": "Deteksi berhasil",
+      "ringkasan": "Ditemukan: Motor",
+      "frames": 6,
+      "items": [
+        {
+          "name": "Motor",
+          "hazard": true,
+          "note": "Berpotensi menghambat pejalan kaki"
+        }
+      ]
+    }
+  ]
+}
