@@ -18,14 +18,46 @@ Lihat seluruh contoh hasil uji desktop dan mobile (termasuk panel detail, video 
 - **Keterangan potensi hambatan** — Setiap temuan dilengkapi label dan keterangan (misalnya *Berpotensi menghambat pejalan kaki*, *Berpotensi menghambat (kerusakan trotoar)*, *Berpotensi menghambat (genangan air)*).
 - **Walkable AI Mobile via Wi-Fi** — Mendukung pratinjau kamera langsung, ambil foto, **rekam video langsung** (hingga 30 detik), **upload foto/video** (video maks. **200 MB**, foto maks. **16 MB**), GPS opsional, riwayat per perangkat, dan **ekspor PDF**.
 
-## Menjalankan di Windows
+## Persyaratan & Instalasi (Windows)
 
-Gunakan Python 3.11–3.13 64-bit dengan Tcl/Tk. Dari PowerShell di folder proyek:
+### Prasyarat
+- **Windows 10/11 64-bit**
+- **Python 3.11–3.13 64-bit** dengan **Tcl/Tk** (bawaan installer resmi dari [python.org](https://www.python.org/downloads/windows/)). Pastikan mencentang **Add python.exe to PATH** saat instalasi.
+- **Git** (opsional, untuk clone repositori).
+- **Koneksi internet** saat instalasi dependensi dan analisis pertama kali (untuk mengunduh bobot model otomatis sekitar 98 MB ke folder `models/`).
+
+### Langkah Instalasi
+
+1. **Clone repositori** (atau unduh ZIP dari GitHub lalu ekstrak):
+   ```powershell
+   git clone https://github.com/papaaaa-dap/Walkable-AI.git
+   cd Walkable-AI
+   ```
+
+2. **Buat lingkungan virtual (`.venv`)**:
+   ```powershell
+   python -m venv .venv
+   ```
+
+3. **Pasang dependensi Python**:
+   ```powershell
+   .\.venv\Scripts\python.exe -m pip install --upgrade pip
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+4. **Siapkan bobot model & dataset (opsional untuk offline)**:
+   - Saat aplikasi pertama kali melakukan analisis, bobot model (`segformer-ade-b2-int8.onnx`, `yolov4-tiny.cfg`, `yolov4-tiny.weights`, `kerusakan-rdd.onnx`) akan diunduh otomatis dan diverifikasi SHA-256 ke folder `models/`.
+   - Jika ingin memakai aplikasi secara **luring (offline)** di laptop lain, salin folder `models/` dan (opsional) `dataset/raw/` secara manual ke dalam folder proyek.
+
+### Verifikasi Instalasi
+
+Pastikan seluruh dependensi terpasang dengan baik dengan menjalankan unit test:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest -v test_langsung test_mobile test_aturan test_antarmuka
 ```
+
+## Menjalankan Aplikasi
 
 ### Mode Desktop (Kamera Langsung / Foto / Video Lokal)
 
